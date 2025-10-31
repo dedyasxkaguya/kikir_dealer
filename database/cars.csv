@@ -1,0 +1,31 @@
+id,uuid,brand,model,year,price,isNew,image,power
+0,202510300001,Toyota,Innova,2025,649999000,1,https://i.imgur.com/kR8XvWl.png,gas
+1,202510300002,Honda,CR-V,2024,525000000,1,https://i.imgur.com/S2d5YjB.png,gas
+2,202510300003,Mitsubishi,Xpander,2023,280000000,0,https://i.imgur.com/HqV1w8c.png,gas
+3,202510300004,Suzuki,Ertiga,2024,250500000,1,https://i.imgur.com/rL4eT3Z.png,gas
+4,202510300005,Daihatsu,Terios,2023,267500000,0,https://i.imgur.com/pZ8vFmX.png,gas
+5,202510300006,Nissan,Livina,2022,235000000,0,https://i.imgur.com/gK9xW5A.png,gas
+6,202510300007,Wuling,Confero,2024,195000000,1,https://i.imgur.com/L1M4kHw.png,gas
+7,202510300008,Hyundai,Creta,2025,385000000,1,https://i.imgur.com/FwT0E8m.png,gas
+8,202510300009,Toyota,Rush,2023,278000000,0,https://i.imgur.com/zN6XyUj.png,gas
+9,202510300010,Honda,Brio,2024,185000000,1,https://i.imgur.com/Qe2gD0O.png,gas
+10,202510300011,BMW,X5,2025,1850000000,1,https://i.imgur.com/vHq0M1u.png,electric
+11,202510300012,Mercedes-Benz,C-Class,2024,1200000000,1,https://i.imgur.com/Z4w2f7N.png,gas
+12,202510300013,Audi,A4,2023,950000000,0,https://i.imgur.com/Y3pWp8h.png,gas
+13,202510300014,Volvo,XC90,2025,1600000000,1,https://i.imgur.com/w2R1v7N.png,electric
+14,202510300015,Volkswagen,Tiguan,2024,650000000,1,https://i.imgur.com/nQ7vK1s.png,gas
+15,202510300016,Peugeot,3008,2023,580000000,0,https://i.imgur.com/o2K8P3Q.png,gas
+16,202510300017,Wuling,Air EV,2024,250000000,1,https://i.imgur.com/QjR7nE9.png,electric
+17,202510300018,Morris Garage,ZS EV,2025,480000000,1,https://i.imgur.com/MG8ZsEv.png,electric
+18,202510300019,BYD,Atto 3,2024,520000000,1,https://i.imgur.com/jE1lU9X.png,electric
+19,202510300020,Chery,Tiggo 7 Pro,2024,450000000,1,https://i.imgur.com/C7Rtg2P.png,gas
+20,202510300021,Isuzu,Mu-X,2023,580000000,0,https://i.imgur.com/I7XsMuX.png,diesel
+21,202510300022,Ford,Ranger,2022,480000000,0,https://i.imgur.com/F8Rd9Nr.png,diesel
+22,202510300023,Jeep,Wrangler,2025,1800000000,1,https://i.imgur.com/J9Wr4Lk.png,gas
+23,202510300024,Mazda,CX-5,2024,620000000,1,https://i.imgur.com/M5Cx9Pd.png,gas
+24,202510300025,Tesla,Model 3,2025,1300000000,1,https://i.imgur.com/T3S1mOd.png,electric
+25,202510300026,Porsche,Taycan,2024,2500000000,1,https://i.imgur.com/P8Tay9C.png,electric
+26,202510300027,KIA,Sportage,2023,450000000,0,https://i.imgur.com/K3S4p0R.png,gas
+27,202510300028,Subaru,Forester,2024,550000000,1,https://i.imgur.com/S8F4s5T.png,gas
+28,202510300029,Hyundai,Ioniq 5,2025,850000000,1,https://i.imgur.com/H5I0n1Q.png,electric
+29,202510300030,BYD,Dolphin,2024,425000000,1,https://i.imgur.com/B7D0lpH.png,electric

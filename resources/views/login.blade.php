@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <x-bootstrap></x-bootstrap>
+</head>
+
+<body class="p-4">
+    <form action="{{ route('login.user') }}" method="POST" class="form p-4 rounded-4 mx-auto my-4 w-50 shadow-lg d-flex flex-column gap-2">
+        <h5>Welcome to the App</h5>
+        <h6 class="text-secondary fw-light">Fill out some form first</h6>
+        @csrf
+        <label for="">Masukkan Email
+            <input type="email" name="email" id="1" class="form-control">
+        </label>
+        <label for="">Masukkan Password
+            <input type="text" name="password" id="2" class="form-control">
+        </label>
+        <input type="submit" value="Login" class="btn btn-primary p-2">
+        <span class="text-secondary">Doesnt have an account?
+            <a href="/user/register">register now</a>
+        </span>
+    </form>
+</body>
+</html>
